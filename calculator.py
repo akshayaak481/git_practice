@@ -1,3 +1,9 @@
-a=10
-b=20
-print("Sum:",a+b)
+def add(a,b):
+    return a+b
+def sub(a,b):
+    return a-b
+def mul(a,b):
+    return a*b
+print(add(4,2))
+print(sub(5,1))
+print(mul(4,3))
